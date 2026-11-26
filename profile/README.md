@@ -4,7 +4,7 @@
 
 <br>
 
-### ⚡ Divisions
+### Divisions
 
 <table>
   <tr>
@@ -14,7 +14,7 @@
   </tr>
 </table>
 
-### 🛠️ Active builds
+### Active builds
 
 <table>
   <tr>
@@ -29,7 +29,7 @@
   </tr>
 </table>
 
-### 🧭 Operating principles
+### Operating principles
 
 - **Light by design.** If it slows your machine down, it isn't finished.
 - **Built from real problems.** Every project starts with something we needed ourselves.
@@ -39,7 +39,7 @@
 
 <p align="center"><sub>This is the first build. It won't be the last.</sub></p>
 <p align="center">
-  <a href="https://github.com/Shalby-Industries/sonic-dominion">⭐ Star our work</a> ·
-  <a href="https://ko-fi.com/omarshalby">☕ Support us on Ko-fi</a> ·
-  <a href="https://github.com/Shalby-Industries/.github/blob/main/SECURITY.md">🔒 Report a security issue</a>
+  <a href="https://github.com/Shalby-Industries/sonic-dominion">Star our work</a> ·
+  <a href="https://ko-fi.com/omarshalby">Support us on Ko-fi</a> ·
+  <a href="https://github.com/Shalby-Industries/.github/blob/main/SECURITY.md">Report a security issue</a>
 </p>
